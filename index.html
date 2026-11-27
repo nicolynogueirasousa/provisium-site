@@ -1,28 +1,117 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>landing page provisium</title>
 	<link rel="stylesheet" href="css/style.css">
 </head>
-<body>
 
-	<script src="js/script.js"></script>
-	<div class="cabacalho">
-		<div class="logo">
-			<img src="" alt="">
-		</div>
-		<div class="botoes-cabecalho">
-			<div class="bc-1">
-				<a href="#">Como funciona</a>
-			</div>
-			<div ca>
+<body>
+	<header>
+		<nav class="wrap">
+			<a href="#inicio" class="wordmark">
+				<img src="img/logo.png" alt="Logo">
+			</a>
+
+			<div class="links">
+				<a href="#como-funciona">Como funciona</a>
 				<a href="#">Abrir Protótipo</a>
 			</div>
+		</nav>
+	</header>
+	<main id="inicio">
+		<section class="hero">
+			<div class="wrap hero-grid">
+				<div>
+					<p>Grandes Navegações * Séculos XV e XVI</p>
+					<h1>PROVISIUM</h1>
+					<p class="motto">Cada provisão uma chance de chegar</p>
+					<p class="intro">Quantos mantimentos levar? Planeje a carga da tripulação e descubra como
+						guardar os alimentos para que eles durem mais durante a travessia. </p>
+					<div class="actions">
+						<a href="#" class="button">Planejar uma travessia
+							<span aria-hidden="true">-></span>
+						</a>
+						<a href="#como-funciona" class="more">Como funciona?</a>
+					</div>
+				</div>
+				<figure class="art"><img src="img/caravela.webp" alt="caravela carta naútica"></figure>
+			</div>
+		</section>
+		<section class="features wrap" id="como-funciona" aria-labelledby="funciona">
+			<div class="features-heading">
+				<h2 id="funciona">Da despensa ao porão</h2>
+				<p>Duas ferramentas para preparar a partida.</p>
+			</div>
+			<div class="cards">
+				<article class="feature">
+					<h3>Calculadora de provisões</h3>
+					<p>Informe quantas pessoas vão embarcar e a duração em meses ou anos. Veja quanto levar de cada
+						alimento
+						com três meses extras de reserva.
+					</p>
+					<form class="demo" id="simulacao">
+						<div class="demo-fields">
+							<label>Pessoas a bordo
+								<input id="pessoas" type="number" min="1" max="10000" step="1" value="40" required>
+							</label>
+							<label>Duração em meses
+								<input id="meses" type="number" min="1" max="1200" step="1" value="6" required>
+							</label>
+						</div>
+						<button class="button" type="submit">Calcular provisões</button>
+						<output class="demo-result" id="reultado" for="pessoas meses" aria-live="polite"></output>
+					</form>
 			
-		</div>
-
-	</div>
+				</article>
+				<article class="feature">
+				<div>
+					<h3>Guia do porão</h3>
+					<p>Escolha os alimentos da sua carga e consulte práticas de consevação.</p>
+					<div class="demo">
+						<label for="alimento">Alimento
+							<select id="alimento">
+								<option value="">Selecione um alimento</option>
+								<option value="carne">Carne salgada</option>
+								<option value="peixe">Peixe seco</option>
+								<option value="biscoito">Biscoito de bordo</option>
+							</select>
+						</label>
+						<p class="demo-result" id="dica" role="status"></p>
+					</div>
+				</div>
+			</article>
+			</div>
+		</section>
+		<section class="example" aria-labelledby="travessia">
+			<div>
+				<h2 id="travessia">Uma travessia de seis meses</h2>
+				<p>Em uma viagem com 40 pessoas, o Provisium soma 90 dias de reserva aos 180 dias de viagem e calcula os
+					mantimentos para os 270 dias.
+				</p><a href="#" class="button">Experimentar o cálculo</a>
+			</div>
+			<dl class="figures">
+				<div>
+					<dt>Pessoas</dt>
+					<dd>40</dd>
+				</div>
+				<div>
+					<dt>Dias de reserva</dt>
+					<dd>90</dd>
+				</div>
+				<div>
+					<dt>Dias no total</dt>
+					<dd>270</dd>
+				</div>
+			</dl>
+		</section>
+	</main>
+	<footer>
+		<div class="wrap"><a href="#inicio" class="wordmark">PROVISIUM</a></div>
+	</footer>
+	<script src="script.js"></script>
 </body>
+
 </html>
