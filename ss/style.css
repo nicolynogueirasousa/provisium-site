@@ -122,6 +122,7 @@ nav{
     margin-top: 28px;
 }
 .button{
+    margin-top: 10px;
     display: inline-flex;
     align-items: center;
     gap: 13px;
@@ -215,6 +216,7 @@ nav{
 }
 .example .button{
     margin-top: 18px;
+    margin-left: 30px;
 }
 .figures{
     display: grid;
@@ -248,4 +250,71 @@ footer .wrap{
 }
 footer .wordmark{
     color: var(--ink);
+}
+
+.txt-calculo{
+    margin-left:30px ;
+}
+
+/* tela 840px */
+
+@media(max-width: 841px){
+    .wrap{
+    width: calc(100% - 36px);
+    }
+    .hero-grid{
+        gap: 20px;
+    }
+    .hero h1{
+        font-size: clamp(43px, 8.2vw, 69px);
+    }
+    .features-heading{
+        display: block;
+    }
+    .features-heading p {
+        margin-top: 6px;
+    }
+}
+
+/* Telas 620px */
+
+@media(max-width: 620px){
+    .hero-grid,
+    .cards,
+    .example-grid{
+        grid-template-columns: 1fr;
+    }
+    nav{
+        min-height: 62px;
+    }
+    .links{
+        gap: 12px;
+    }
+    .links a:first-child{
+        display: none;
+    }
+    .hero,
+    .features,
+    .example{
+        padding-block: 28px;
+    }
+    .art img{
+        aspect-ratio: 1.6;
+    }
+    .feature{
+        padding: 15px;
+    }
+    .figures{
+        margin: 0;
+    }
+    .figures dd{
+        font-size: 27px;
+    }
+}
+
+/* telas 410px */
+@media(max-width: 410px){
+    .demo-fields{
+        grid-template-columns: 1fr;
+    }
 }
